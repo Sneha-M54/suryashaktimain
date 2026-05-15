@@ -42,15 +42,6 @@ Surya Shakti is a full Jetpack Compose Android app for solar-powered homes. It u
 - `ui/components`: reusable cards, fields, progress, chart, and formatters.
 - `ui/theme`: yellow/black Compose theme.
 
-## How To Open In Android Studio
-
-1. Open Android Studio.
-2. Choose **File > Open**.
-3. Select this folder:
-   `C:\Users\ADMIN\OneDrive\Desktop\my code\suryashaktimain`
-4. Wait for Gradle sync to finish.
-5. If Android Studio asks for an SDK, install/select API 35 or API 34.
-
 ## How To Run
 
 1. Start an Android emulator or connect a phone with USB debugging enabled.
